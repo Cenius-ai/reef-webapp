@@ -78,7 +78,7 @@ _Full guide: [`USAGE.md`](USAGE.md)_
 
 ## Architecture
 
-Full-stack app application, delivered as a complete, runnable project (168 files). Top-level layout: `assets/`, `components/`, `composables/`, `layouts/`, `pages/`, `public/`, `server/`, `stores/`. `install.sh` provisions dependencies and seeds demo data, so the app boots with something to show. Setup details live in [`INSTALL.md`](INSTALL.md).
+Full-stack app application, delivered as a complete, runnable project (155 files). Top-level layout: `assets/`, `components/`, `composables/`, `layouts/`, `pages/`, `public/`, `server/`, `stores/`. `install.sh` provisions dependencies and seeds demo data, so the app boots with something to show. Setup details live in [`INSTALL.md`](INSTALL.md).
 
 ## FAQ
 
