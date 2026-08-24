@@ -1,6 +1,7 @@
 # Reef — complete Full-stack app monitoring dashboard example app
 
-**Reef** is a free, open-source monitoring dashboard built with Full-stack app. Reef is a home automation IoT dashboard built with Nuxt 3 (Vue/TypeScript). Run it locally, deploy it as a self-hosted monitoring dashboard, or [remix it on cenius.ai](https://cenius.ai/marketplace/p/reef?ref=gh&utm_campaign=reef-webapp) to make it your own — the whole application (code, design, seeded demo data) ships in this repository under the Apache-2.0 license.
+This repository contains the complete source for **Reef**, an open-source monitoring dashboard built with Full-stack app. Reef is a home automation IoT dashboard built with Nuxt 3 (Vue/TypeScript). Everything Reef needs to run is here — code, seed data, install scripts. Apache-2.0-licensed — use Reef commercially, self-host it, or [remix Reef on cenius.ai](https://cenius.ai/marketplace/p/reef?ref=gh&utm_campaign=reef-webapp) to make it yours.
+
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE) ![Stack](https://img.shields.io/badge/Stack-Full--stack%20app-3b82f6) [![Built with cenius.ai](https://img.shields.io/badge/Built%20with-cenius.ai-8b5cf6)](https://cenius.ai)
 
@@ -16,7 +17,7 @@ _Local clone? See [Quick start](#quick-start) below. cenius.ai is the zero-setup
 
 ![Reef demo — monitoring dashboard built with Full-stack app](.github/media/hero_flagship.gif)
 
-▶ **[Watch the full demo video](https://cenius.ai/marketplace/p/reef?ref=gh&utm_campaign=reef-webapp)** — the complete walkthrough, playing on the project's cenius.ai page · [MP4 file](.github/media/demo.mp4)
+📽 **[Watch the walkthrough](https://cenius.ai/marketplace/p/reef?ref=gh&utm_campaign=reef-webapp)** — plays on cenius.ai · [MP4 file](.github/media/demo.mp4)
 
 ## Screenshots
 
@@ -39,6 +40,10 @@ _Local clone? See [Quick start](#quick-start) below. cenius.ai is the zero-setup
 ```
 
 See [`INSTALL.md`](INSTALL.md) for full setup and usage instructions.
+
+## Architecture
+
+Full-stack app project, delivered as a complete runnable codebase (155 files). Top-level layout: `assets/`, `components/`, `composables/`, `layouts/`, `pages/`, `public/`, `server/`, `stores/`. `install.sh` wires up dependencies and loads seed records; after it runs the app has real data to show. See [`INSTALL.md`](INSTALL.md) for complete setup instructions.
 
 ## Usage guide
 
@@ -76,31 +81,27 @@ The interface automatically adapts to your operating system’s light/dark prefe
 
 _Full guide: [`USAGE.md`](USAGE.md)_
 
-## Architecture
-
-Full-stack app application, delivered as a complete, runnable project (155 files). Top-level layout: `assets/`, `components/`, `composables/`, `layouts/`, `pages/`, `public/`, `server/`, `stores/`. `install.sh` provisions dependencies and seeds demo data, so the app boots with something to show. Setup details live in [`INSTALL.md`](INSTALL.md).
-
 ## FAQ
 
-### How do I self-host Reef?
+### Can I deploy Reef on my own infrastructure?
 
-Everything you need ships in this repo: clone it, run `./install.sh` to install dependencies and seed demo data, then follow [`INSTALL.md`](INSTALL.md) to start it. No external services required.
-
-### Can I change Reef without writing code?
-
-Open it on [cenius.ai](https://cenius.ai/marketplace/p/reef?ref=gh&utm_campaign=reef-webapp) and describe the changes you want in plain English — the platform modifies the app and gives you a new, downloadable build.
-
-### What powers Reef under the hood?
-
-The app is built with Full-stack app. What you see in this repo is the full production source, demo data included. Highlights include device Detail Page.
+Pull the repo, run `./install.sh`, and you are up — the script installs packages and pre-seeds the database. [`INSTALL.md`](INSTALL.md) covers any platform-specific tweaks.
 
 ### Does the Reef license allow commercial use?
 
 It is. Apache-2.0 licensing means you can build a product on it, sell it, or use it inside a company with no fees. Details: [LICENSE](LICENSE).
 
-### Can I rebrand or white-label Reef?
+### Can I remove the Reef name and use my own?
 
-Absolutely. [Open it on cenius.ai](https://cenius.ai/marketplace/p/reef?ref=gh&utm_campaign=reef-webapp) and remix it there — platform modifications come with full rebrand and relicense rights over your derivative, so the result is entirely yours.
+Yes. The MIT license lets you remove the original branding and ship under your own name. For a guided approach, [remix it on cenius.ai](https://cenius.ai/marketplace/p/reef?ref=gh&utm_campaign=reef-webapp): you get a fresh build with full rebrand and relicense rights.
+
+### Can non-developers customise Reef?
+
+Open it on [cenius.ai](https://cenius.ai/marketplace/p/reef?ref=gh&utm_campaign=reef-webapp) and describe the changes you want in plain English — the platform modifies the app and gives you a new, downloadable build.
+
+### What powers Reef under the hood?
+
+Reef runs on Full-stack app. This repo holds the full production source: you can inspect every part of it before deploying. Highlights include device Detail Page.
 
 ## License & rebranding
 
